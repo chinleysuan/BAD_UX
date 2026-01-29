@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticketmaster - Live Events</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-group">
+                <h1 class="logo">ticketmaster<span>®</span></h1>
+                <nav class="desktop-nav">
+                    <a href="#">Concerts</a>
+                    <a href="#">Sports</a>
+                    <a href="#">Arts & Theatre</a>
+                </nav>
+            </div>
+            <div class="user-group">
+                <a href="#">My Tickets</a>
+                <a href="#">Sell</a>
+                <a href="#">Help</a>
+                <div class="profile">
+                    <img src="https://i.pravatar.cc/100?u=patrick" alt="Patrick">
+                    <span>Patrick</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-search">
+        <h2>Find Live Events Near You</h2>
+        <div class="search-bar">
+            <div class="search-field">
+                <i class="fa-solid fa-location-dot"></i>
+                <div class="field-info">
+                    <label>LOCATION</label>
+                    <input type="text" value="New York, NY">
+                </div>
+            </div>
+            <div class="search-field">
+                <i class="fa-solid fa-calendar-days"></i>
+                <div class="field-info">
+                    <label>DATES</label>
+                    <select><option>All Dates</option></select>
+                </div>
+            </div>
+            <div class="search-field grow">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <div class="field-info">
+                    <label>SEARCH</label>
+                    <input type="text" placeholder="Artist, Event, or Venue">
+                </div>
+            </div>
+            <button class="search-btn">Search</button>
+        </div>
+        <p class="edit-link"><i class="fa-solid fa-gear"></i> Edit interests ></p>
+    </section>
+
+    <main class="main-content">
+        <section class="event-block">
+            <div class="header-row">
+                <h3>Events Near New York, NY</h3>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div class="event-grid">
+                <div class="event-card" style="background-image: url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=500&q=80')">
+                    <div class="overlay">
+                        <h4>Harry Styles</h4>
+                        <p>FEB 28 • Madison Square Garden</p>
+                        <button class="ticket-btn">Find Tickets</button>
+                    </div>
+                </div>
+                <div class="event-card" style="background-image: url('https://images.unsplash.com/photo-1508344928928-7165737180ff?auto=format&fit=crop&w=500&q=80')">
+                    <div class="overlay">
+                        <h4>New York Yankees</h4>
+                        <p>MAR 10 • Yankee Stadium</p>
+                        <button class="ticket-btn">Find Tickets</button>
+                    </div>
+                </div>
+                <div class="event-card" style="background-image: url('https://images.unsplash.com/photo-1527224857830-43a7acc85260?auto=format&fit=crop&w=500&q=80')">
+                    <div class="overlay">
+                        <h4>Jo Koy</h4>
+                        <p>APR 5 • Radio City Music Hall</p>
+                        <button class="ticket-btn">Find Tickets</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="event-block">
+            <div class="header-row">
+                <h3>Trending This Week</h3>
+                <i class="fa-solid fa-chevron-right"></i>
+            </div>
+            <div class="event-grid">
+                <div class="event-card" style="background-image: url('https://images.unsplash.com/photo-1563240381-5ccf7690ca08?auto=format&fit=crop&w=500&q=80')">
+                    <div class="overlay">
+                        <h4>Beyoncé</h4>
+                        <p>MAY 15 • Soldier Field (Chicago)</p>
+                        <button class="ticket-btn">Find Tickets</button>
+                    </div>
+                </div>
+                <div class="event-card" style="background-image: url('https://images.unsplash.com/photo-1459749411177-042180ce673c?auto=format&fit=crop&w=500&q=80')">
+                    <div class="overlay">
+                        <h4>Taylor Swift</h4>
+                        <p>MAY 20 • Gillette Stadium</p>
+                        <button class="ticket-btn">Find Tickets</button>
+                    </div>
+                </div>
+                <div class="event-card" style="background-image: url('https://images.unsplash.com/photo-1493225255756-d9584f8606e9?auto=format&fit=crop&w=500&q=80')">
+                    <div class="overlay">
+                        <h4>Drake</h4>
+                        <p>JUL 8 • State Farm Arena</p>
+                        <button class="ticket-btn">Find Tickets</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bottom-tabs">
+        <div class="tab active"><i class="fa-solid fa-house"></i></div>
+        <div class="tab"><i class="fa-solid fa-headphones"></i><span>Concerts</span></div>
+        <div class="tab"><i class="fa-solid fa-baseball"></i><span>Sports</span></div>
+        <div class="tab"><i class="fa-solid fa-masks-theater"></i><span>Arts</span></div>
+    </footer>
+
+</body>
+</html>
